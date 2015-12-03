@@ -4100,7 +4100,7 @@ Tehn, Stretta, Greater Than Zero, monohusche... and of courses our viewers at ho
 --
 --
 
-# tintinnabulome
+# [tintinnabulome](https://github.com/monome-community/collected-ms/tree/master/tintinnabulome)
 
 <html>
 <h3 style="color:red">This app requires <a href="https://github.com/monome-community/collected/tree/master/monomebridge">monomebridge</a> in order to work properly with serialosc.</h3>

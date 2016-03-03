@@ -2265,11 +2265,9 @@ The Party Van is a live performance patch with dozens of modules and dsp effects
 --
 --
 
-# [tml_refactor](http://archive.monome.org/docs/app:tml_refactor)
+# [tml_refactor](https://github.com/monome-community/collected/tree/master/tml)
 
-### *currently hosted on archive.monome.org and needs a new home* 
-
-![](http://archive.monome.org/docs/_media/app:tml_v034_screen.png)
+![](https://github.com/monome-community/collected/raw/master/tml/tml_v034_screen.png)
 
 tehn micro looper for 64/128/256 and arc2/4
  

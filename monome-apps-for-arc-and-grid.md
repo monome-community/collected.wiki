@@ -491,11 +491,9 @@ I hope you find this useful. I know it will help me in my work. I hope it helps 
 --
 --
 
-# [monome home](http://archive.monome.org/docs/app:monome_home)
+# [monome home](https://github.com/monome-community/Monome-Home)
 
-### *currently hosted on archive.monome.org and needs a new home*
-
-![](http://archive.monome.org/docs/_media/app:monome_home_r1.jpeg)
+![](https://github.com/monome-community/Monome-Home/raw/master/monome-home.jpg)
 
 monome home collects information about all of the serialosc devices currently connected to your computer and displays it in a simple device list.
 

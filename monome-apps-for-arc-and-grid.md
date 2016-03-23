@@ -2478,7 +2478,9 @@ The chords in this app aren't restricted to the set above, rather the notes of t
 --
 --
 
-#[arpeggiator](https://github.com/monome-community/collected/tree/master/arpeggiator)
+#[arpeggiator](https://github.com/monome-community/arpeggiator)
+
+![](https://github.com/monome-community/arpeggiator/raw/master/arpeggiator.png)
 
 [http://vimeo.com/24764522](http://vimeo.com/24764522)
 

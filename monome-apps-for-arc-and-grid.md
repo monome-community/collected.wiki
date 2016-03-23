@@ -2329,13 +2329,13 @@ and start howling at your monome.
 --
 --
 
-# [64 Faders](https://github.com/monome-community/collected/tree/master/64faders)
+# [64 Faders](https://github.com/monome-community/64faders)
 
 created by: sean pierce
 
 64 separate midi faders over 8 pages for the 64 monome
 
-![](https://github.com/monome-community/collected/raw/master/64faders/app-64_faders.png)
+![](https://github.com/monome-community/64faders/raw/master/app-64_faders.png)
 
 basically, select a midi channel to output from. the bottom row selects which 'page' of faders is in use. go through and map these to whatever daw you are using. the midi cc outs are listed on the app and you can adjust the slide speed (need a little work). uses the awesome monome control max5 objects by jim drake.
 

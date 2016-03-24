@@ -2846,13 +2846,13 @@ flin is a cyclic poly-rhythm MIDI music box.
 --
 
 
-# [HELIX](https://github.com/monome-community/collected/tree/master/helix)
+# [HELIX](https://github.com/monome-community/collected-ms/tree/master/helix)
 
 created by: ds
 
 helix is a live midi looping app for monome, pure data and either monomeserial or monomebridge/serialosc. 
 
-![](https://github.com/monome-community/collected/blob/master/helix/app-helix.png?raw=true)
+![](https://github.com/monome-community/collected-ms/blob/master/helix/app-helix.png?raw=true)
 
 ## features:
 

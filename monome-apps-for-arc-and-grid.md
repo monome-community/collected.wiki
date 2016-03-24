@@ -2750,11 +2750,11 @@ cygnet is a real-time eight-track performance recorder. Notes are mapped to the 
 --
 --
 
-#[Daemon](https://github.com/monome-community/collected/tree/master/Daemon)
+#[Daemon](https://github.com/monome-community/daemon)
 
 created by: Anders Ekman
 
-![](https://github.com/monome-community/collected/blob/master/Daemon/app-daemon_main.jpg?raw=true)
+![](https://github.com/monome-community/daemon/raw/master/app-daemon_main.jpg)
 
 Daemon is an app that combines five step sequencers with tools for advanced harmonic control. It has a simple sine wave sound engine but can also be used in MIDI mode or a combination of the two. Each sequencer features independent tempo and the ability to sync to rewire.
 

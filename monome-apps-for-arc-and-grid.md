@@ -2660,7 +2660,7 @@ It wasn't really designed as musical tool, it grew out of a need to create a lon
 --
 --
 
-#[Bloon](https://github.com/monome-community/collected/tree/master/Bloon)
+#[Bloon](https://github.com/monome-community/bloon)
 
 created by: JP (made by robot)
 
@@ -2678,10 +2678,6 @@ X scale can be changed from standard scales without affecting the loop.
 App outputs midi.
 
 If left alone, the app will become generative, each note can change +1, -1 stay the same on the X axis each time it plays.
-
-
-##Code Depot
-* [http://code.google.com/p/bloon/](http://code.google.com/p/bloon/)
 
 --
 --

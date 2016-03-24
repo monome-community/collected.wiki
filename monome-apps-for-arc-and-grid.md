@@ -1157,19 +1157,19 @@ N.B – i used the mini-audicle version of chuck, and it has a slider for bpm. i
 --
 --
 
-#[dj64](https://github.com/monome-community/collected/tree/master/dj64)
+#[dj64](https://github.com/monome-community/dj64)
 
 Created by Bitbasic
 
 Dj emulation for the 40h / 64. Using 64 buttons, the user controls 2 decks, a virtual mixer, and several effects.
 
 
-![](https://github.com/monome-community/collected/blob/master/dj64/app-dj64v1.1.png?raw=true)
+![](https://github.com/monome-community/dj64/raw/master/app-dj64v1.1.png)
 
 
 The functions of a typical DJ setup have been modeled in Max/MSP, and are controllable using the monome. As well as this, several effects can be used to add more versatility and creativity to a DJ set.
 
-[http://vimeo.com1333520](http://vimeo.com1333520)
+[http://vimeo.com/1333520](http://vimeo.com/1333520)
 
 --
 --

@@ -2918,13 +2918,13 @@ use these to create your own interfaces for controlling synths, other apps or yo
 --
 --
 
-# [Isonome 128](https://github.com/monome-community/collected/tree/master/Isonome%20128)
+# [Isonome 128](https://github.com/monome-community/isonome128)
 
 created by: [http://www.soundcloud.com/misk](http://www.soundcloud.com/misk)
 
 Isomorphic MIDI interface that provides all needed visual feedback on the monome.
 
-![](https://github.com/monome-community/collected/blob/master/Isonome%20128/app-isonome_pic.png?raw=true)
+![](https://github.com/monome-community/isonome128/raw/master/app-isonome_pic.png)
 
 This little guy splits a 128 in half vertically, in such a way that the left 64 buttons act as an isomorphic MIDI interface that is capable of sending MIDI note data to whatever you please.
 

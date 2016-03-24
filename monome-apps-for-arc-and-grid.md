@@ -2645,11 +2645,11 @@ this is more of an example patch that can easily be added to other applications 
 --
 --
 
-# [blinken park](https://github.com/monome-community/collected/tree/master/blinken%20park)
+# [blinken park](https://github.com/monome-community/blinken-park)
 
 written by stretta
 
-![](https://github.com/monome-community/collected/blob/master/blinken%20park/app-blinken_park.png?raw=true)
+![](https://github.com/monome-community/blinken-park/raw/master/app-blinken_park.png)
 
 blinken park creates random, modally-constrained MIDI notes (and lights) The monome button grid provides two axes of interaction: birth rate (how often new notes/LED form) and persistence (note/led duration).
 

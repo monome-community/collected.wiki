@@ -4763,14 +4763,14 @@ created by: griotspeak
 --
 --
 
-# [liiive](https://github.com/monome-community/collected/tree/master/liiive)
+# [liiive](https://github.com/monome-community/liiive)
 
 liiive is a Max For Live app allows to control Ableton Live and more (with modules...).
 
 it was designed to take full advantage of variable brightness 256 and arc 4 with "push" button.
 Currently, this app doesn't work with monome 64, 128 and 256 without variable brightness, essential. Arc 4 is optionnal.
 
-![](https://github.com/monome-community/collected/blob/master/liiive/liiive_overview_images_7.1.jpg?raw=true)
+![](https://github.com/monome-community/liiive/raw/master/liiive_overview_images_7.1.jpg)
 
 created by: alexaugier
 

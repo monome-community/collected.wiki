@@ -2594,11 +2594,11 @@ for full version max users, you can edit the message objects in the subpatch "pu
 --
 --
 
-#[Balron40h](https://github.com/monome-community/collected/tree/master/balron)
+#[Balron40h](https://github.com/monome-community/balron)
 
 **Created by:** vladspears
 
-![](https://github.com/monome-community/collected/blob/master/balron/balron_40h_interface.png?raw=true)
+![](https://github.com/monome-community/balron/raw/master/balron_40h_interface.png)
 
 **Long description:**
 

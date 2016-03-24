@@ -4538,7 +4538,7 @@ Incisor looks for MIDI notes coming from Molar and translates them into position
 --
 --
 
-# [jellyfish](https://github.com/monome-community/collected/tree/master/jellyfish)
+# [jellyfish](https://github.com/monome-community/collected-ms/tree/master/jellyfish)
 
 mix movies
 

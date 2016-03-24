@@ -5804,7 +5804,7 @@ Blinker is an app designed in Pure Data for the monome. It creates a bunch of li
 --
 --
 
-# [chili](https://github.com/monome-community/collected/tree/master/chili)
+# [chili](https://github.com/monome-community/chili)
 
 chuck is looping images
 
@@ -5822,7 +5822,7 @@ all controls are on the monome, easy
 
 [http://vimeo.com/64641926](http://vimeo.com/64641926)
 
-(music by [https://soundcloud.com/r_o/Humph](https://soundcloud.com/r_o/Humph))
+(music by [https://soundcloud.com/r_o](https://soundcloud.com/r_o))
 
 ## features
 

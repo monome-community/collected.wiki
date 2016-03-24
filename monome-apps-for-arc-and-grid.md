@@ -2682,9 +2682,9 @@ If left alone, the app will become generative, each note can change +1, -1 stay 
 --
 --
 
-#[boiingg](https://github.com/monome-community/collected/tree/master/boiingg)
+#[boiingg](https://github.com/monome-community/boiingg)
 
-![](https://github.com/monome-community/collected/blob/master/boiingg/app-jr.mnm.boiingg.0.1.4.jpg?raw=true)
+![](https://github.com/monome-community/boiingg/raw/master/app-jr.mnm.boiingg.0.1.4.jpg)
 
 written by Jules (pixelmechanic)
 

@@ -955,7 +955,7 @@ smallbatch acts as a virtual client/server system that sits on top of serialosc,
 --
 --
 
-#[64fingers](https://github.com/monome-community/collected/tree/master/64fingers)
+#[64fingers](https://github.com/monome-community/collected-ms/tree/master/64fingers)
 
 created by: dovemouse
 

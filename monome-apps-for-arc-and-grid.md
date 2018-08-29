@@ -959,7 +959,7 @@ smallbatch acts as a virtual client/server system that sits on top of serialosc,
 
 created by: dovemouse
 
-![](https://github.com/monome-community/collected/raw/master/64fingers/64fingersv2screen.jpg)
+![](https://github.com/monome-community/collected-ms/raw/master/64fingers/64fingersv2screen.jpg)
 
 Each button represents a sample or loop which can be triggered in one of 4 ways.
 
